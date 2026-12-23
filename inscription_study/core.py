@@ -77,7 +77,7 @@ def make_corpus() -> dict:
         "period_years": list(PERIOD_YEARS),
         "strides": {f"{p}-{r}": stride for (p, r), stride in STRIDES.items()},
         "groups_data": groups,
-        "note": "artificial masks are applied only to preserved synthetic characters; authentic lacunae are deferred",
+        "note": "artificial masks are applied only to preserved synthetic characters; authentic lacunae are out of scope",
     }
 
 

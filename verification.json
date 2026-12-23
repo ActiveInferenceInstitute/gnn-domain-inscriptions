@@ -4,34 +4,33 @@
     "sha256": "f7bd8501f0e808369f0ee220baeed733510d3458dc8f60a99c38ae892041cd99"
   },
   "code_files_sha256": {
-    "inscription_study/__init__.py": "0a4a6071630d49cdab1f7592067baa561be5e89c67a34e7907fe8905f7f1ba3d",
-    "inscription_study/core.py": "d20d0e3dc939b75c77c69b9278cd0af0fe0853efd40e909bcf7570679d554aa5",
-    "inscription_study/study.py": "2bfff6c17b07d1199d48034ba39eb75040acb5aff7f13c6fe54b1f4f3dd84462",
-    "run.sh": "47ce401ab528427624044cf61b4d0aac6500e777e555cb2c278d7144df6095d3",
+    "inscription_study/__init__.py": "9d6788e260afca46d68a5863f8e6ef8db7e319d6439a4c848a89cba01d8bc135",
+    "inscription_study/core.py": "5bc965a0eeb6566db368dcf0fd317e6ea39c1fda8e621d037ad93b97fe98f428",
+    "inscription_study/study.py": "48710c10c3642db27ae4edc95d9d04b72e1823138d2a7a3756f999959ee89652",
+    "run.sh": "ef0d7b2236ae75be4f189b85a4f2c81c812882bcbd9c06a148b9d7825fb61056",
     "tests/test_core.py": "14101220871032e8e2dece5fb8f38b7f155ead02214365f7f960e033fbb8323a",
     "tests/test_study.py": "705a3ea6c90053ba3aad7e2730e0825919156b154180b204afd2cf83103ed3f5"
   },
-  "deferred_rank": 28,
   "evidence": {
     "files_sha256": {
       "analysis.json": "f7bd8501f0e808369f0ee220baeed733510d3458dc8f60a99c38ae892041cd99",
-      "corpus-data.json": "5a3ffbac4bae0a7fedebc70bdc23ed1d88263b26067a3bf125de15b7d0ee0003",
-      "protocol.json": "582a8f3b5abdc743fca0d31ca661a3f72333b5d9faba83bdf10011a4bc7ddb3b",
-      "report.md": "083e3f2ab3686e697387e7865fbabe8f883b2dd8a964c1caa32bf10aad235c0f",
+      "corpus-data.json": "1cd98aa5c286b7484e575c8170e376874d26ca4deb903274a1949922372c1c1c",
+      "protocol.json": "03adc5399525902694bc2a83df45aac7cf202dcf4be6952f20e5d066ca1b85df",
+      "report.md": "224f8df64ec513bde4324944e35afa5684b986b7319c482704c14978ecef8e52",
       "restoration-results.json": "ccd511d8a23192037297a7525fbb609b6d3f174c166997e4b20f2098583d20f0"
     },
     "manifest": "evidence/manifest.json",
-    "manifest_sha256": "a3602421b68833b632919180a11b6815d86a349b913dc6675fd791211d843737",
+    "manifest_sha256": "7300043e4518e627286dda4d221d2e25a6b0cecc4b87d71f22fee8cc09400a4f",
     "replay": {
       "command": "PYTHON=python3.13 sh run.sh verify",
       "evidence_files_checked": 5,
       "log": "verification/replay.log",
-      "log_sha256": "02d81b5bb93de0480fa79dbb7c61a6321682df6f04dde282bc14b06078fb3441",
+      "log_sha256": "85d4a6ae513b9907c2716513a82bad5d95a370962b0ae4fde79edc014865a7b5",
       "ok": true,
       "replayed_files": 5
     },
     "study_run_log": "verification/study.log",
-    "study_run_log_sha256": "a03541729bb37b20184dea460649212f17e92d61f7967bc9b699795d4e01ef21"
+    "study_run_log_sha256": "b07400681cab66c41524af8d6b4ddb9e7eb45f4103bef19cf5a9d172475c12e4"
   },
   "gate_checks": {
     "contextual_beats_ngram": true,
@@ -50,10 +49,10 @@
     "witnesses": 96
   },
   "id": "28",
-  "name": "gnn-deferred-28-inscriptions",
+  "name": "gnn-domain-inscriptions",
   "protocol": {
     "file": "evidence/protocol.json",
-    "sha256": "582a8f3b5abdc743fca0d31ca661a3f72333b5d9faba83bdf10011a4bc7ddb3b"
+    "sha256": "03adc5399525902694bc2a83df45aac7cf202dcf4be6952f20e5d066ca1b85df"
   },
   "python": "3.13.18",
   "release": {
@@ -63,12 +62,13 @@
     "state": "local exploratory candidate, unreleased",
     "uploaded": false
   },
-  "schema": "gnn-deferred-study-verification/v1",
+  "research_rank": 28,
+  "schema": "gnn-research-study-verification/v1",
   "stage": "exploratory-local-pilot",
   "study_metadata": {
     "date": "2026-12-22",
     "release_boundary": "Local exploratory synthetic inscription pilot only. No remote writes, publication, merge or deposit. No authentic-loss, provenance or historical attribution claim; artificial masks apply only to preserved synthetic characters.",
-    "study": "Deferred Study 28: Ancient inscriptions and damaged texts"
+    "study": "GNN Research Study 28: Ancient inscriptions and damaged texts"
   },
   "test_runs": {
     "Python 3.13.18": {
@@ -84,8 +84,8 @@
   },
   "verification_logs_sha256": {
     "verification/check.log": "5469fd58ebdb770d646d4f4c0898417f69e6b601ca8149296903c82de522602d",
-    "verification/replay.log": "02d81b5bb93de0480fa79dbb7c61a6321682df6f04dde282bc14b06078fb3441",
-    "verification/study.log": "a03541729bb37b20184dea460649212f17e92d61f7967bc9b699795d4e01ef21",
+    "verification/replay.log": "85d4a6ae513b9907c2716513a82bad5d95a370962b0ae4fde79edc014865a7b5",
+    "verification/study.log": "b07400681cab66c41524af8d6b4ddb9e7eb45f4103bef19cf5a9d172475c12e4",
     "verification/test-index.csv": "11589926ba3b088d4ee4bd28789801ded9b536534c97d7ad4ba64797c6b9e001"
   },
   "verified_utc": "2026-12-23T03:26:18+00:00"

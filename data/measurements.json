@@ -3574,7 +3574,7 @@
         23
       ],
       "masked_positions_per_fragment": 4,
-      "note": "artificial masks are applied only to preserved synthetic characters; authentic lacunae are deferred",
+      "note": "artificial masks are applied only to preserved synthetic characters; authentic lacunae are out of scope",
       "period_years": [
         300,
         600,
@@ -3603,7 +3603,7 @@
       "gate_checks": "related witnesses remain within one group split, preserved characters supply evaluable query outcomes, contextual restorer and entropy reveals are compared by held-out character log loss and date error with query count, deterministic replay.",
       "limitations": [
         "Synthetic 24-group, 4-witness corpus with cyclic-stride character transitions; no licensed real inscription corpus, transcription states or parallel editions were downloaded.",
-        "Artificial masks hide preserved characters only; authentic losses and damage processes are not modeled and remain deferred.",
+        "Artificial masks hide preserved characters only; authentic losses and damage processes are not modeled and remain out of scope.",
         "Only 6 provenance strata and 10 glyphs; no scribal convention drift, fragment linkage uncertainty or contextual neural restorer.",
         "Entropy reveal strategy is greedy one-step per fragment; no parallel consultation or abstention policy."
       ],
@@ -3670,7 +3670,7 @@
       },
       "release_boundary": "Local exploratory synthetic inscription pilot only. No remote writes, publication, merge or deposit. No authentic-loss, provenance or historical attribution claim; artificial masks apply only to preserved synthetic characters.",
       "schema": "inscriptions-pilot-protocol/v1",
-      "study": "Deferred Study 28: Ancient inscriptions and damaged texts"
+      "study": "GNN Research Study 28: Ancient inscriptions and damaged texts"
     },
     "restoration-results.json": {
       "scenarios": {
@@ -3858,11 +3858,11 @@
   },
   "evidence_files_sha256": {
     "analysis.json": "f7bd8501f0e808369f0ee220baeed733510d3458dc8f60a99c38ae892041cd99",
-    "corpus-data.json": "5a3ffbac4bae0a7fedebc70bdc23ed1d88263b26067a3bf125de15b7d0ee0003",
-    "protocol.json": "582a8f3b5abdc743fca0d31ca661a3f72333b5d9faba83bdf10011a4bc7ddb3b",
+    "corpus-data.json": "1cd98aa5c286b7484e575c8170e376874d26ca4deb903274a1949922372c1c1c",
+    "protocol.json": "03adc5399525902694bc2a83df45aac7cf202dcf4be6952f20e5d066ca1b85df",
     "restoration-results.json": "ccd511d8a23192037297a7525fbb609b6d3f174c166997e4b20f2098583d20f0"
   },
-  "evidence_manifest_sha256": "e7130e20876075af9e59d08a388cb03fb134fab8be659b2484586cf789452389",
+  "evidence_manifest_sha256": "7300043e4518e627286dda4d221d2e25a6b0cecc4b87d71f22fee8cc09400a4f",
   "study": 28,
   "title": "Ancient inscriptions and damaged texts"
 }
