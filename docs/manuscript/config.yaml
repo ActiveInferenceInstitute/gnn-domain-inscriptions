@@ -1,0 +1,33 @@
+paper:
+  title: "Ancient inscriptions and damaged texts: which missing mark would resolve an attribution?"
+  cover:
+    image: docs/manuscript/figures/cover.png
+    alt: "Graphical abstract. Which missing mark would resolve an attribution?. Gate passes: 24 groups / 96 witnesses; group split disjoint; related Held-out restoration (character log loss / date MAE): character_ngrams q=0: 2.1540 / 134.81 years.. Scope: Release a fragment browser showing incompatible readings and their support. Artificial masks supply ground truth only on preserved material. Genuine losses remain unresolved without independent eviden"
+  frontmatter:
+  - 00a_plate.md
+  - 00b_plate.md
+  - 00c_plate.md
+  - 00d_plate.md
+authors:
+- name: Daniel Ari Friedman
+  affiliation: Active Inference Institute
+  email: daniel@activeinference.institute
+  orcid: 0000-0001-6232-9096
+publication:
+  release_status: unreleased
+metadata:
+  language: en
+manuscript_dir: docs/manuscript
+rendering:
+  section_breaks: false
+  figure_height_fraction: 0.59
+  front_matter_figure_height_fraction: 0.64
+  cover_height_fraction: 0.51
+  include_date: false
+render:
+  formats:
+    pdf: true
+    html: true
+    slides: false
+    docx: false
+    epub: false

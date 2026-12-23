@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-22",
+  "gate_checks": "related witnesses remain within one group split, preserved characters supply evaluable query outcomes, contextual restorer and entropy reveals are compared by held-out character log loss and date error with query count, deterministic replay.",
+  "limitations": [
+    "Synthetic 24-group, 4-witness corpus with cyclic-stride character transitions; no licensed real inscription corpus, transcription states or parallel editions were downloaded.",
+    "Artificial masks hide preserved characters only; authentic losses and damage processes are not modeled and remain deferred.",
+    "Only 6 provenance strata and 10 glyphs; no scribal convention drift, fragment linkage uncertainty or contextual neural restorer.",
+    "Entropy reveal strategy is greedy one-step per fragment; no parallel consultation or abstention policy."
+  ],
+  "models": {
+    "character_ngrams": "global bigram model pooled over development visible transitions, add-0.5 smoothing, predicts masked characters from nearest visible left symbol; date baseline predicts development mean date",
+    "contextual_restorer": "six stratum-specific bigram models (period x region), posterior over strata from visible adjacent pairs, posterior-predictive masked-character distribution from nearest visible/revealed left symbol; date is posterior expected period year",
+    "entropy_reveals": "at each query step reveal the remaining masked position in each fragment minimizing expected total predictive entropy of the other remaining masked positions under the contextual restorer; q in 0..3 queries",
+    "metrics": "held-out masked character log loss on remaining masked characters and held-out date MAE by query count"
+  },
+  "pinned_corpus": {
+    "alphabet": 10,
+    "development_groups": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "groups": 24,
+    "held_out_groups": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "ithaca_note": "No licensed inscription corpus or Ithaca model weights were downloaded; this is a disclosed synthetic cyclic-stride corpus with provenance strata and dates.",
+    "mask_source": "preserved_character: every artificial mask hides a preserved synthetic character with known ground truth; related witnesses stay in the same group split",
+    "masked_positions_per_fragment": 4,
+    "periods": 3,
+    "query_budgets": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "regions": 2,
+    "seed_base": 28000,
+    "strata": 6,
+    "strides": {
+      "0-0": 1,
+      "0-1": 6,
+      "1-0": 2,
+      "1-1": 7,
+      "2-0": 3,
+      "2-1": 8
+    },
+    "text_length": 20,
+    "witnesses_per_group": 4
+  },
+  "release_boundary": "Local exploratory synthetic inscription pilot only. No remote writes, publication, merge or deposit. No authentic-loss, provenance or historical attribution claim; artificial masks apply only to preserved synthetic characters.",
+  "schema": "inscriptions-pilot-protocol/v1",
+  "study": "Deferred Study 28: Ancient inscriptions and damaged texts"
+}
