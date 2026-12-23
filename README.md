@@ -4,7 +4,7 @@
 
 Daniel Ari Friedman · Active Inference Institute · [daniel@activeinference.institute](mailto:daniel@activeinference.institute)
 
-**Preprint** · [DOI 10.5281/zenodo.25579982](https://doi.org/10.5281/zenodo.25579982) · [Concept DOI 10.5281/zenodo.25579981](https://doi.org/10.5281/zenodo.25579981) · [Zenodo record 25579982](https://zenodo.org/records/25579982) · [Source release v2026.12.23.1](https://github.com/ActiveInferenceInstitute/gnn-domain-inscriptions/releases/tag/v2026.12.23.1) · [Offline HTML](paper/gnn-domain-inscriptions.html) · [Source on main](https://github.com/ActiveInferenceInstitute/gnn-domain-inscriptions/tree/main)
+**Preprint** · [DOI 10.5281/zenodo.25579982](https://doi.org/10.5281/zenodo.25579982) · [Concept DOI 10.5281/zenodo.25579981](https://doi.org/10.5281/zenodo.25579981) · [Zenodo record 25579982](https://zenodo.org/records/25579982) · [alphaXiv AI Track discussion](https://www.alphaxiv.org/abs/2612.ancient-inscriptions-damaged-text-attribution) · [Source release v2026.12.23.1](https://github.com/ActiveInferenceInstitute/gnn-domain-inscriptions/releases/tag/v2026.12.23.1) · [Offline HTML](paper/gnn-domain-inscriptions.html) · [Source on main](https://github.com/ActiveInferenceInstitute/gnn-domain-inscriptions/tree/main)
 
 **Status: published research preprint; DOI [10.5281/zenodo.25579982](https://doi.org/10.5281/zenodo.25579982) · Source release [v2026.12.23.1](https://github.com/ActiveInferenceInstitute/gnn-domain-inscriptions/tree/v2026.12.23.1).** Publication-ready manuscript for Ancient inscriptions and damaged texts in the Active Inference Institute GNN domain series, with the verified pilot code, pinned evidence, tests, historical receipt, six-chapter manuscript and tracked PDF, HTML and offline receipt.
 
