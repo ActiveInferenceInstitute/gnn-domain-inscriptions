@@ -48,7 +48,7 @@ def sha256_file(path: Path) -> str:
 def collect_protocol() -> dict[str, Any]:
     return {
         "schema": "inscriptions-pilot-protocol/v1",
-        "study": "Deferred Study 28: Ancient inscriptions and damaged texts",
+        "study": "GNN Research Study 28: Ancient inscriptions and damaged texts",
         "date": "2026-12-22",
         "release_boundary": "Local exploratory synthetic inscription pilot only. No remote writes, publication, merge or deposit. No authentic-loss, provenance or historical attribution claim; artificial masks apply only to preserved synthetic characters.",
         "pinned_corpus": {
@@ -77,7 +77,7 @@ def collect_protocol() -> dict[str, Any]:
         "gate_checks": "related witnesses remain within one group split, preserved characters supply evaluable query outcomes, contextual restorer and entropy reveals are compared by held-out character log loss and date error with query count, deterministic replay.",
         "limitations": [
             "Synthetic 24-group, 4-witness corpus with cyclic-stride character transitions; no licensed real inscription corpus, transcription states or parallel editions were downloaded.",
-            "Artificial masks hide preserved characters only; authentic losses and damage processes are not modeled and remain deferred.",
+            "Artificial masks hide preserved characters only; authentic losses and damage processes are not modeled and remain out of scope.",
             "Only 6 provenance strata and 10 glyphs; no scribal convention drift, fragment linkage uncertainty or contextual neural restorer.",
             "Entropy reveal strategy is greedy one-step per fragment; no parallel consultation or abstention policy.",
         ],
@@ -172,7 +172,7 @@ def write_report(path: Path, analysis: dict[str, Any]) -> None:
     lines = [
         "# Ancient inscriptions and damaged texts pilot",
         "",
-        "Local exploratory synthetic inscription pilot for Deferred Study 28. No remote write or public release occurred.",
+        "Local exploratory synthetic inscription pilot for GNN Research Study 28. No remote write or public release occurred.",
         "",
         "## Gate checks",
         "",

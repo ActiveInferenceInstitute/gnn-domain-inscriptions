@@ -1,6 +1,6 @@
 # Ancient inscriptions and damaged texts pilot
 
-Local exploratory synthetic inscription pilot for Deferred Study 28. No remote write or public release occurred.
+Local exploratory synthetic inscription pilot for GNN Research Study 28. No remote write or public release occurred.
 
 ## Gate checks
 

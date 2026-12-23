@@ -2,7 +2,7 @@
 
 Primary evidence is shown in [@fig:results], secondary comparison in [@fig:sensitivity] and gate verification in [@fig:checks].
 
-Local exploratory synthetic inscription pilot for Deferred Study 28. No remote write or public release occurred.
+Local exploratory synthetic inscription pilot for GNN Research Study 28. No remote write or public release occurred.
 
 ## Gate checks
 

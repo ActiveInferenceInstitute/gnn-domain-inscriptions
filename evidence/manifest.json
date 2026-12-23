@@ -1,10 +1,11 @@
 {
   "code_files": {
-    "inscription_study/__init__.py": "0a4a6071630d49cdab1f7592067baa561be5e89c67a34e7907fe8905f7f1ba3d",
-    "inscription_study/core.py": "d20d0e3dc939b75c77c69b9278cd0af0fe0853efd40e909bcf7570679d554aa5",
-    "inscription_study/study.py": "2bfff6c17b07d1199d48034ba39eb75040acb5aff7f13c6fe54b1f4f3dd84462",
+    "inscription_study/__init__.py": "9d6788e260afca46d68a5863f8e6ef8db7e319d6439a4c848a89cba01d8bc135",
+    "inscription_study/core.py": "5bc965a0eeb6566db368dcf0fd317e6ea39c1fda8e621d037ad93b97fe98f428",
+    "inscription_study/study.py": "48710c10c3642db27ae4edc95d9d04b72e1823138d2a7a3756f999959ee89652",
     "run.sh": "ef0d7b2236ae75be4f189b85a4f2c81c812882bcbd9c06a148b9d7825fb61056",
     "tests/test_core.py": "14101220871032e8e2dece5fb8f38b7f155ead02214365f7f960e033fbb8323a",
+    "tests/test_publication.py": "9323aaf0dfb2016da9161a1e70bb162d1f789f868ebeaeddbb635697c74277d1",
     "tests/test_study.py": "705a3ea6c90053ba3aad7e2730e0825919156b154180b204afd2cf83103ed3f5"
   },
   "created_by": "inscription_study.study",
@@ -14,16 +15,16 @@
       "sha256": "f7bd8501f0e808369f0ee220baeed733510d3458dc8f60a99c38ae892041cd99"
     },
     "corpus-data.json": {
-      "bytes": 56136,
-      "sha256": "5a3ffbac4bae0a7fedebc70bdc23ed1d88263b26067a3bf125de15b7d0ee0003"
+      "bytes": 56140,
+      "sha256": "1cd98aa5c286b7484e575c8170e376874d26ca4deb903274a1949922372c1c1c"
     },
     "protocol.json": {
-      "bytes": 3165,
-      "sha256": "582a8f3b5abdc743fca0d31ca661a3f72333b5d9faba83bdf10011a4bc7ddb3b"
+      "bytes": 3173,
+      "sha256": "03adc5399525902694bc2a83df45aac7cf202dcf4be6952f20e5d066ca1b85df"
     },
     "report.md": {
-      "bytes": 1569,
-      "sha256": "083e3f2ab3686e697387e7865fbabe8f883b2dd8a964c1caa32bf10aad235c0f"
+      "bytes": 1573,
+      "sha256": "224f8df64ec513bde4324944e35afa5684b986b7319c482704c14978ecef8e52"
     },
     "restoration-results.json": {
       "bytes": 4156,

@@ -3368,7 +3368,7 @@
     23
   ],
   "masked_positions_per_fragment": 4,
-  "note": "artificial masks are applied only to preserved synthetic characters; authentic lacunae are deferred",
+  "note": "artificial masks are applied only to preserved synthetic characters; authentic lacunae are out of scope",
   "period_years": [
     300,
     600,

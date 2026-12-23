@@ -17,8 +17,8 @@
   contextual q=0 1.3733 / 21.25 yr; contextual with entropy reveals q=1
   1.1955, q=2 1.0691, q=3 0.8480 (date 21.25 throughout); remaining masked
   chars 128/96/64/32; 96 reveals at q=3.
-- **Deferred:** real licensed inscription corpus, Ithaca weights, authentic
+- **Out of scope:** real licensed inscription corpus, Ithaca weights, authentic
   lacunae/damage, witness linkage uncertainty, scribal conventions, parallel
   consultation and abstention policies.
 - **Boundary:** synthetic protocol only; no remote/public/archive action; prior
-  receipts preserved; authentic losses explicitly deferred.
+  receipts preserved; authentic losses explicitly out of scope.
