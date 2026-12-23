@@ -1,0 +1,34 @@
+{
+  "code_files": {
+    "inscription_study/__init__.py": "0a4a6071630d49cdab1f7592067baa561be5e89c67a34e7907fe8905f7f1ba3d",
+    "inscription_study/core.py": "d20d0e3dc939b75c77c69b9278cd0af0fe0853efd40e909bcf7570679d554aa5",
+    "inscription_study/study.py": "2bfff6c17b07d1199d48034ba39eb75040acb5aff7f13c6fe54b1f4f3dd84462",
+    "run.sh": "ef0d7b2236ae75be4f189b85a4f2c81c812882bcbd9c06a148b9d7825fb61056",
+    "tests/test_core.py": "14101220871032e8e2dece5fb8f38b7f155ead02214365f7f960e033fbb8323a",
+    "tests/test_study.py": "705a3ea6c90053ba3aad7e2730e0825919156b154180b204afd2cf83103ed3f5"
+  },
+  "created_by": "inscription_study.study",
+  "evidence_files": {
+    "analysis.json": {
+      "bytes": 4820,
+      "sha256": "f7bd8501f0e808369f0ee220baeed733510d3458dc8f60a99c38ae892041cd99"
+    },
+    "corpus-data.json": {
+      "bytes": 56136,
+      "sha256": "5a3ffbac4bae0a7fedebc70bdc23ed1d88263b26067a3bf125de15b7d0ee0003"
+    },
+    "protocol.json": {
+      "bytes": 3165,
+      "sha256": "582a8f3b5abdc743fca0d31ca661a3f72333b5d9faba83bdf10011a4bc7ddb3b"
+    },
+    "report.md": {
+      "bytes": 1569,
+      "sha256": "083e3f2ab3686e697387e7865fbabe8f883b2dd8a964c1caa32bf10aad235c0f"
+    },
+    "restoration-results.json": {
+      "bytes": 4156,
+      "sha256": "ccd511d8a23192037297a7525fbb609b6d3f174c166997e4b20f2098583d20f0"
+    }
+  },
+  "schema": "inscriptions-manifest/v1"
+}

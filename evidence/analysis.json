@@ -1,0 +1,200 @@
+{
+  "gate_checks": {
+    "contextual_beats_ngram": true,
+    "development_groups": 16,
+    "entropy_reveals_reduce_log_loss": true,
+    "group_split_disjoint": true,
+    "groups": 24,
+    "held_out_groups": 8,
+    "masked_positions_total": 384,
+    "pilot_gate_satisfied": true,
+    "preserved_characters_evaluable": true,
+    "query_outcomes_evaluable": true,
+    "related_witnesses_same_split": true,
+    "smoothing_alpha": 0.5,
+    "visible_transition_pairs_used_for_fit": 759,
+    "witnesses": 96
+  },
+  "restoration_scenarios": {
+    "contextual_restorer_q0": {
+      "all_reveals_preserved_masked": true,
+      "character_log_loss": 1.373273994,
+      "date_mae_years": 21.249867032,
+      "fragments_evaluated": 32,
+      "query_budget": 0,
+      "remaining_masked_characters": 128,
+      "revealed_positions": 0,
+      "revealed_sample": [],
+      "variant": "contextual_restorer"
+    },
+    "contextual_restorer_q1": {
+      "all_reveals_preserved_masked": true,
+      "character_log_loss": 1.195481262,
+      "date_mae_years": 21.249948642,
+      "fragments_evaluated": 32,
+      "query_budget": 1,
+      "remaining_masked_characters": 96,
+      "revealed_positions": 32,
+      "revealed_sample": [
+        {
+          "group_id": 16,
+          "position": 2,
+          "witness": 0
+        },
+        {
+          "group_id": 16,
+          "position": 18,
+          "witness": 1
+        },
+        {
+          "group_id": 16,
+          "position": 0,
+          "witness": 2
+        },
+        {
+          "group_id": 16,
+          "position": 10,
+          "witness": 3
+        },
+        {
+          "group_id": 17,
+          "position": 8,
+          "witness": 0
+        },
+        {
+          "group_id": 17,
+          "position": 0,
+          "witness": 1
+        },
+        {
+          "group_id": 17,
+          "position": 0,
+          "witness": 2
+        },
+        {
+          "group_id": 17,
+          "position": 1,
+          "witness": 3
+        }
+      ],
+      "variant": "contextual_restorer"
+    },
+    "contextual_restorer_q2": {
+      "all_reveals_preserved_masked": true,
+      "character_log_loss": 1.069122275,
+      "date_mae_years": 21.250001518,
+      "fragments_evaluated": 32,
+      "query_budget": 2,
+      "remaining_masked_characters": 64,
+      "revealed_positions": 64,
+      "revealed_sample": [
+        {
+          "group_id": 16,
+          "position": 2,
+          "witness": 0
+        },
+        {
+          "group_id": 16,
+          "position": 7,
+          "witness": 0
+        },
+        {
+          "group_id": 16,
+          "position": 18,
+          "witness": 1
+        },
+        {
+          "group_id": 16,
+          "position": 5,
+          "witness": 1
+        },
+        {
+          "group_id": 16,
+          "position": 0,
+          "witness": 2
+        },
+        {
+          "group_id": 16,
+          "position": 13,
+          "witness": 2
+        },
+        {
+          "group_id": 16,
+          "position": 10,
+          "witness": 3
+        },
+        {
+          "group_id": 16,
+          "position": 14,
+          "witness": 3
+        }
+      ],
+      "variant": "contextual_restorer"
+    },
+    "contextual_restorer_q3": {
+      "all_reveals_preserved_masked": true,
+      "character_log_loss": 0.847961545,
+      "date_mae_years": 21.250000541,
+      "fragments_evaluated": 32,
+      "query_budget": 3,
+      "remaining_masked_characters": 32,
+      "revealed_positions": 96,
+      "revealed_sample": [
+        {
+          "group_id": 16,
+          "position": 2,
+          "witness": 0
+        },
+        {
+          "group_id": 16,
+          "position": 7,
+          "witness": 0
+        },
+        {
+          "group_id": 16,
+          "position": 16,
+          "witness": 0
+        },
+        {
+          "group_id": 16,
+          "position": 18,
+          "witness": 1
+        },
+        {
+          "group_id": 16,
+          "position": 5,
+          "witness": 1
+        },
+        {
+          "group_id": 16,
+          "position": 15,
+          "witness": 1
+        },
+        {
+          "group_id": 16,
+          "position": 0,
+          "witness": 2
+        },
+        {
+          "group_id": 16,
+          "position": 13,
+          "witness": 2
+        }
+      ],
+      "variant": "contextual_restorer"
+    },
+    "ngram_baseline_q0": {
+      "all_reveals_preserved_masked": true,
+      "character_log_loss": 2.153986498,
+      "date_mae_years": 134.8125,
+      "fragments_evaluated": 32,
+      "query_budget": 0,
+      "remaining_masked_characters": 128,
+      "revealed_positions": 0,
+      "revealed_sample": [],
+      "variant": "ngram_baseline"
+    }
+  },
+  "schema": "inscriptions-pilot-analysis/v1",
+  "unit_of_analysis": "synthetic held-out inscription fragments grouped by related witnesses (8 groups x 4 witnesses = 32 fragments)"
+}

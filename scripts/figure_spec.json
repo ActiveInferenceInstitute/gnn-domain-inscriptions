@@ -1,0 +1,135 @@
+{
+  "title": "Ancient inscriptions and damaged texts: which missing mark would resolve an attribution?",
+  "question": "Which missing mark would resolve an attribution?",
+  "slug": "inscriptions",
+  "category": "Humanities",
+  "headlines": [
+    "Gate passes: 24 groups / 96 witnesses; group split disjoint; related",
+    "Held-out restoration (character log loss / date MAE):",
+    "character_ngrams q=0: 2.1540 / 134.81 years."
+  ],
+  "design": {
+    "data": "Pinned synthetic corpus: 24 inscription groups (16 development, 8 held-out), Artificial masks: 4 positions per fragment (**384 masked preserved",
+    "mechanism": "Infer text, provenance and damage from visible characters and metadata. Reveal a masked span, consult a parallel or abstain. Prefer calibrated restorations with few inspections.",
+    "comparison": "Mask preserved characters and split related inscriptions together. Compare character n-grams, a contextual restorer and entropy-based reveals. Score held-out character log loss and date error by query count.",
+    "gate": "Proceed once related witnesses remain within one split and preserved characters supply evaluable query outcomes. Defer conclusions about authentic losses where independent evidence is absent."
+  },
+  "gate_lines": [
+    "contextual_beats_ngram: True",
+    "development_groups: 16",
+    "entropy_reveals_reduce_log_loss: True",
+    "group_split_disjoint: True",
+    "groups: 24",
+    "held_out_groups: 8",
+    "masked_positions_total: 384"
+  ],
+  "footer": "Release a fragment browser showing incompatible readings and their support. Artificial masks supply ground truth only on preserved material. Genuine losses remain unresolved without independent eviden",
+  "alt": "Graphical abstract. Which missing mark would resolve an attribution?. Gate passes: 24 groups / 96 witnesses; group split disjoint; related Held-out restoration (character log loss / date MAE): character_ngrams q=0: 2.1540 / 134.81 years.. Scope: Release a fragment browser showing incompatible readings and their support. Artificial masks supply ground truth only on preserved material. Genuine losses remain unresolved without independent eviden",
+  "primary": {
+    "heading": "Held-out restoration by model and query count",
+    "header": [
+      "Scenario",
+      "Query budget",
+      "Remaining masked chars",
+      "Character log loss",
+      "Date MAE (years)",
+      "Revealed"
+    ],
+    "rows": [
+      [
+        "character_ngrams",
+        "0",
+        "128",
+        "2.1540",
+        "134.81",
+        "0"
+      ],
+      [
+        "contextual_restorer + entropy reveals",
+        "0",
+        "128",
+        "1.3733",
+        "21.25",
+        "0"
+      ],
+      [
+        "contextual_restorer + entropy reveals",
+        "1",
+        "96",
+        "1.1955",
+        "21.25",
+        "32"
+      ],
+      [
+        "contextual_restorer + entropy reveals",
+        "2",
+        "64",
+        "1.0691",
+        "21.25",
+        "64"
+      ],
+      [
+        "contextual_restorer + entropy reveals",
+        "3",
+        "32",
+        "0.8480",
+        "21.25",
+        "96"
+      ]
+    ]
+  },
+  "secondary": {
+    "heading": "Held-out restoration by model and query count",
+    "header": [
+      "Scenario",
+      "Query budget",
+      "Remaining masked chars",
+      "Character log loss",
+      "Date MAE (years)",
+      "Revealed"
+    ],
+    "rows": [
+      [
+        "character_ngrams",
+        "0",
+        "128",
+        "2.1540",
+        "134.81",
+        "0"
+      ],
+      [
+        "contextual_restorer + entropy reveals",
+        "0",
+        "128",
+        "1.3733",
+        "21.25",
+        "0"
+      ],
+      [
+        "contextual_restorer + entropy reveals",
+        "1",
+        "96",
+        "1.1955",
+        "21.25",
+        "32"
+      ],
+      [
+        "contextual_restorer + entropy reveals",
+        "2",
+        "64",
+        "1.0691",
+        "21.25",
+        "64"
+      ],
+      [
+        "contextual_restorer + entropy reveals",
+        "3",
+        "32",
+        "0.8480",
+        "21.25",
+        "96"
+      ]
+    ]
+  },
+  "short": "inscriptions"
+}

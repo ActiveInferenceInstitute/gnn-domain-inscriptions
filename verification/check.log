@@ -1,0 +1,12 @@
+test_corpus_pinned_group_split_and_witnesses (test_core.InscriptionCoreTests.test_corpus_pinned_group_split_and_witnesses) ... ok
+test_entropy_reveal_choice_and_preserved_masks (test_core.InscriptionCoreTests.test_entropy_reveal_choice_and_preserved_masks) ... ok
+test_model_estimation_recovers_strides (test_core.InscriptionCoreTests.test_model_estimation_recovers_strides) ... ok
+test_posterior_and_context_distribution (test_core.InscriptionCoreTests.test_posterior_and_context_distribution) ... ok
+test_restoration_metrics_order_and_determinism (test_core.InscriptionCoreTests.test_restoration_metrics_order_and_determinism) ... ok
+test_generate_and_verify_evidence (test_study.InscriptionStudyTests.test_generate_and_verify_evidence) ... ok
+test_protocol_declares_synthetic_corpus_and_authentic_loss_boundary (test_study.InscriptionStudyTests.test_protocol_declares_synthetic_corpus_and_authentic_loss_boundary) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.347s
+
+OK
