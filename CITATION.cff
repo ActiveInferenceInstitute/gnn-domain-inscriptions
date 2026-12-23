@@ -54,6 +54,9 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.25579981
     description: "Concept DOI for the preprint series"
+  - type: url
+    value: https://www.alphaxiv.org/abs/2612.ancient-inscriptions-damaged-text-attribution
+    description: alphaXiv AI Track discussion page
 preferred-citation:
   type: unpublished
   title: "Ancient inscriptions and damaged texts: which missing mark would resolve an attribution?"

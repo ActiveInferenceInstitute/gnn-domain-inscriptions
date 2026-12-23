@@ -1,4 +1,9 @@
 {
+  "alphaxiv": {
+    "slug": "2612.ancient-inscriptions-damaged-text-attribution",
+    "track": "ai",
+    "url": "https://www.alphaxiv.org/abs/2612.ancient-inscriptions-damaged-text-attribution"
+  },
   "alt": "Graphical abstract. Which missing mark would resolve an attribution?. Gate passes: 24 groups / 96 witnesses; group split disjoint; related Held-out restoration (character log loss / date MAE): character_ngrams q=0: 2.1540 / 134.81 years.. Scope: Release a fragment browser showing incompatible readings and their support. Artificial masks supply ground truth only on preserved material. Genuine losses remain unresolved without independent eviden",
   "category": "Humanities",
   "components": {
